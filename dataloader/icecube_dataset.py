@@ -5,7 +5,7 @@ from typing import Callable
 import torch
 from torch.utils.data import Dataset
 
-from DICE.dataloader.h5_reader import H5Reader
+from dataloader.h5_reader import H5Reader
 
 
 class IceCubeH5Dataset(Dataset):

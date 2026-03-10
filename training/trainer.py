@@ -5,8 +5,8 @@ from tqdm import tqdm
 import torch
 from torch.utils.data import DataLoader
 
-from DICE.training.ema import update_teacher
-from DICE.training.losses import dino_loss
+from training.ema import update_teacher
+from training.losses import dino_loss
 
 
 def train_one_epoch(

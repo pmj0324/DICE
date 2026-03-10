@@ -5,8 +5,8 @@ import copy
 import torch
 import torch.nn as nn
 
-from DICE.models.backbone import MLPBackbone
-from DICE.models.projection_head import DinoProjectionHead
+from models.backbone import MLPBackbone
+from models.projection_head import DinoProjectionHead
 
 
 class DinoModel(nn.Module):

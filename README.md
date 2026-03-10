@@ -4,11 +4,11 @@ Minimal PyTorch starter structure for applying DINO-style self-supervised learni
 
 ## Project layout
 
-- `DICE/dataloader/`: HDF5 reader, dataset, collate, augmentations
-- `DICE/models/`: backbone, projection head, DINO wrapper
-- `DICE/training/`: loss, EMA update, trainer loop, train entrypoint
-- `DICE/utils/`: config, seed, logging, checkpoint helpers
-- `DICE/configs/train.yaml`: default train config
+- `dataloader/`: HDF5 reader, dataset, collate, augmentations
+- `models/`: backbone, projection head, DINO wrapper
+- `training/`: loss, EMA update, trainer loop, train entrypoint
+- `utils/`: config, seed, logging, checkpoint helpers
+- `configs/train.yaml`: default train config
 
 ## Quick start
 
@@ -16,8 +16,8 @@ Minimal PyTorch starter structure for applying DINO-style self-supervised learni
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-python -m DICE.training.train --config DICE/configs/train.yaml
-python -m DICE.training.train --config DICE/configs/train.yaml --h5-path /path/to/data.h5 --dataset-key events
+python -m training.train --config configs/train.yaml
+python -m training.train --config configs/train.yaml --h5-path /path/to/data.h5 --dataset-key events
 ```
 
 ## Notes

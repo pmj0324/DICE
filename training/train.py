@@ -7,18 +7,18 @@ import torch
 import yaml
 from torch.utils.data import DataLoader
 
-from DICE.dataloader.collate import dino_collate_fn
-from DICE.dataloader.icecube_dataset import IceCubeH5Dataset
-from DICE.dataloader.transforms import DinoTwoViewTransform
-from DICE.models.dino import DinoModel
-from DICE.training.trainer import train_one_epoch
-from DICE.utils.config import TrainConfig
-from DICE.utils.seed import set_seed
+from dataloader.collate import dino_collate_fn
+from dataloader.icecube_dataset import IceCubeH5Dataset
+from dataloader.transforms import DinoTwoViewTransform
+from models.dino import DinoModel
+from training.trainer import train_one_epoch
+from utils.config import TrainConfig
+from utils.seed import set_seed
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--config", type=str, default="DICE/configs/train.yaml")
+    parser.add_argument("--config", type=str, default="configs/train.yaml")
     parser.add_argument("--h5-path", type=str, default=None)
     parser.add_argument("--dataset-key", type=str, default=None)
     parser.add_argument("--epochs", type=int, default=None)
